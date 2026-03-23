@@ -1,0 +1,54 @@
+# =========================
+# Node / JS
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+.vite/
+
+# =========================
+# Environment / secrets
+# =========================
+.env
+.env.*
+*.env
+
+# =========================
+# Logs & SOC data (CRITICAL)
+# =========================
+*.log
+logs/
+*.pcap
+*.pcapng
+*.json
+
+# =========================
+# OS / Editor junk
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Temp / cache
+# =========================
+tmp/
+temp/
+.cache/
+
+# =========================
+# Large files
+# =========================
+*.zip
+*.tar
+*.gz
+*.7z
